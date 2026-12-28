@@ -12,18 +12,10 @@ import com.xaldon.opendma.xmlrepo.XmlRepositorySessionProvider;
 public class Lession04_RuntimeTypeInformation
 {
 
-    public static void main(String[] args)
+    public static void main(String[] args) throws Exception
     {
         Lession04_RuntimeTypeInformation lession = new Lession04_RuntimeTypeInformation();
-        try
-        {
-            lession.run();
-        }
-        catch(Exception e)
-        {
-            System.out.println("Error executing tutorial code:");
-            e.printStackTrace(System.out);
-        }
+        lession.run();
     }
     
     private void run() throws Exception

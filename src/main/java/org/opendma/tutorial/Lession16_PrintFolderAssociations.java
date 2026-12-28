@@ -12,18 +12,10 @@ import com.xaldon.opendma.xmlrepo.XmlRepositorySessionProvider;
 public class Lession16_PrintFolderAssociations
 {
 
-    public static void main(String[] args)
+    public static void main(String[] args) throws Exception
     {
         Lession16_PrintFolderAssociations lession = new Lession16_PrintFolderAssociations();
-        try
-        {
-            lession.run();
-        }
-        catch(Exception e)
-        {
-            System.out.println("Error executing tutorial code:");
-            e.printStackTrace(System.out);
-        }
+        lession.run();
     }
     
     private void run() throws Exception

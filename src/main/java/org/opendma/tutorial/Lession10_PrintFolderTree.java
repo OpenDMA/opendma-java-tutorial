@@ -10,18 +10,10 @@ import com.xaldon.opendma.xmlrepo.XmlRepositorySessionProvider;
 public class Lession10_PrintFolderTree
 {
 
-    public static void main(String[] args)
+    public static void main(String[] args) throws Exception
     {
         Lession10_PrintFolderTree lession = new Lession10_PrintFolderTree();
-        try
-        {
-            lession.run();
-        }
-        catch(Exception e)
-        {
-            System.out.println("Error executing tutorial code:");
-            e.printStackTrace(System.out);
-        }
+        lession.run();
     }
     
     private void run() throws Exception

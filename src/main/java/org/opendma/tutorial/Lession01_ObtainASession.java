@@ -11,18 +11,10 @@ import com.xaldon.opendma.xmlrepo.XmlRepositorySessionProvider;
 public class Lession01_ObtainASession
 {
 
-    public static void main(String[] args)
+    public static void main(String[] args) throws Exception
     {
         Lession01_ObtainASession lession = new Lession01_ObtainASession();
-        try
-        {
-            lession.run();
-        }
-        catch(Exception e)
-        {
-            System.out.println("Error executing tutorial code:");
-            e.printStackTrace(System.out);
-        }
+        lession.run();
     }
     
     private void run() throws Exception

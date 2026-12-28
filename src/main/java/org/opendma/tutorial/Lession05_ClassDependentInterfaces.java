@@ -13,18 +13,10 @@ import com.xaldon.opendma.xmlrepo.XmlRepositorySessionProvider;
 public class Lession05_ClassDependentInterfaces
 {
 
-    public static void main(String[] args)
+    public static void main(String[] args) throws Exception
     {
         Lession05_ClassDependentInterfaces lession = new Lession05_ClassDependentInterfaces();
-        try
-        {
-            lession.run();
-        }
-        catch(Exception e)
-        {
-            System.out.println("Error executing tutorial code:");
-            e.printStackTrace(System.out);
-        }
+        lession.run();
     }
     
     private void run() throws Exception

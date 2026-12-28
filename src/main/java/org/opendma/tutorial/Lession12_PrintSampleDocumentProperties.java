@@ -19,18 +19,10 @@ import com.xaldon.opendma.xmlrepo.XmlRepositorySessionProvider;
 public class Lession12_PrintSampleDocumentProperties
 {
 
-    public static void main(String[] args)
+    public static void main(String[] args) throws Exception
     {
         Lession12_PrintSampleDocumentProperties lession = new Lession12_PrintSampleDocumentProperties();
-        try
-        {
-            lession.run();
-        }
-        catch(Exception e)
-        {
-            System.out.println("Error executing tutorial code:");
-            e.printStackTrace(System.out);
-        }
+        lession.run();
     }
     
     private void run() throws Exception

@@ -10,18 +10,10 @@ import com.xaldon.opendma.xmlrepo.XmlRepositorySessionProvider;
 public class Lession02_ListVisibleRepositories
 {
 
-    public static void main(String[] args)
+    public static void main(String[] args) throws Exception
     {
         Lession02_ListVisibleRepositories lession = new Lession02_ListVisibleRepositories();
-        try
-        {
-            lession.run();
-        }
-        catch(Exception e)
-        {
-            System.out.println("Error executing tutorial code:");
-            e.printStackTrace(System.out);
-        }
+        lession.run();
     }
     
     private void run() throws Exception
