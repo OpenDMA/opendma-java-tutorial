@@ -5,10 +5,12 @@
 
     <OdmaObject classNamespace="tutorial" className="SampleRepositoryClass">
         <Property qualifier="opendma" name="Id" type="id"><Value>sample-repo-object</Value></Property>
+        <Property qualifier="opendma" name="RepositoryId" type="id"><Value>sample-repo</Value></Property>
         <Property qualifier="opendma" name="Aspects" type="reference" multiValue="true"></Property>
         <Property qualifier="opendma" name="Name" type="string"><Value>SampleRepository</Value></Property>
         <Property qualifier="opendma" name="DisplayName" type="string"><Value>Sample Repository for Tutorials</Value></Property>
         <Property qualifier="opendma" name="RootFolder" type="reference"><Value>sample-folder-root</Value></Property>
+        <Property qualifier="opendma" name="AllLegalHolds" type="reference" multiValue="true"></Property>
         <Property qualifier="tutorial" name="RepositoryName" type="string"><Value>SampleRepository</Value></Property>
         <Property qualifier="tutorial" name="SampleString" type="string"><Value>Some sample string value</Value></Property>
         <Property qualifier="tutorial" name="SampleInteger" type="integer"><Value>123</Value></Property>
@@ -29,6 +31,7 @@
         <Property qualifier="opendma" name="Instantiable" type="boolean"><Value>false</Value></Property>
         <Property qualifier="opendma" name="Retrievable" type="boolean"><Value>true</Value></Property>
         <Property qualifier="opendma" name="Searchable" type="boolean"><Value>true</Value></Property>
+        <Property qualifier="opendma" name="FullTextSearchable" type="boolean"><Value>true</Value></Property>
         <Property qualifier="opendma" name="Hidden" type="boolean"><Value>false</Value></Property>
         <Property qualifier="opendma" name="System" type="boolean"><Value>true</Value></Property>
     </OdmaObject>
@@ -45,6 +48,7 @@
         <Property qualifier="opendma" name="ReadOnly" type="boolean"><Value>false</Value></Property>
         <Property qualifier="opendma" name="Hidden" type="boolean"><Value>false</Value></Property>
         <Property qualifier="opendma" name="System" type="boolean"><Value>false</Value></Property>
+        <Property qualifier="opendma" name="Filterable" type="boolean"><Value>true</Value></Property>
     </OdmaObject>
     
     <OdmaObject classNamespace="opendma" className="PropertyInfo">
@@ -59,6 +63,7 @@
         <Property qualifier="opendma" name="ReadOnly" type="boolean"><Value>false</Value></Property>
         <Property qualifier="opendma" name="Hidden" type="boolean"><Value>false</Value></Property>
         <Property qualifier="opendma" name="System" type="boolean"><Value>false</Value></Property>
+        <Property qualifier="opendma" name="Filterable" type="boolean"><Value>true</Value></Property>
     </OdmaObject>
     
     <OdmaObject classNamespace="opendma" className="PropertyInfo">
@@ -73,6 +78,7 @@
         <Property qualifier="opendma" name="ReadOnly" type="boolean"><Value>false</Value></Property>
         <Property qualifier="opendma" name="Hidden" type="boolean"><Value>false</Value></Property>
         <Property qualifier="opendma" name="System" type="boolean"><Value>false</Value></Property>
+        <Property qualifier="opendma" name="Filterable" type="boolean"><Value>true</Value></Property>
     </OdmaObject>
     
     <!-- Folder class for directory structure -->
@@ -90,6 +96,7 @@
         <Property qualifier="opendma" name="Instantiable" type="boolean"><Value>true</Value></Property>
         <Property qualifier="opendma" name="Retrievable" type="boolean"><Value>true</Value></Property>
         <Property qualifier="opendma" name="Searchable" type="boolean"><Value>true</Value></Property>
+        <Property qualifier="opendma" name="FullTextSearchable" type="boolean"><Value>true</Value></Property>
         <Property qualifier="opendma" name="Hidden" type="boolean"><Value>false</Value></Property>
         <Property qualifier="opendma" name="System" type="boolean"><Value>false</Value></Property>
     </OdmaObject>
@@ -109,6 +116,7 @@
         <Property qualifier="opendma" name="Instantiable" type="boolean"><Value>true</Value></Property>
         <Property qualifier="opendma" name="Retrievable" type="boolean"><Value>true</Value></Property>
         <Property qualifier="opendma" name="Searchable" type="boolean"><Value>true</Value></Property>
+        <Property qualifier="opendma" name="FullTextSearchable" type="boolean"><Value>true</Value></Property>
         <Property qualifier="opendma" name="Hidden" type="boolean"><Value>false</Value></Property>
         <Property qualifier="opendma" name="System" type="boolean"><Value>false</Value></Property>
     </OdmaObject>
@@ -128,6 +136,7 @@
         <Property qualifier="opendma" name="Instantiable" type="boolean"><Value>true</Value></Property>
         <Property qualifier="opendma" name="Retrievable" type="boolean"><Value>true</Value></Property>
         <Property qualifier="opendma" name="Searchable" type="boolean"><Value>true</Value></Property>
+        <Property qualifier="opendma" name="FullTextSearchable" type="boolean"><Value>true</Value></Property>
         <Property qualifier="opendma" name="Hidden" type="boolean"><Value>false</Value></Property>
         <Property qualifier="opendma" name="System" type="boolean"><Value>false</Value></Property>
     </OdmaObject>
@@ -145,6 +154,7 @@
         <Property qualifier="opendma" name="Instantiable" type="boolean"><Value>true</Value></Property>
         <Property qualifier="opendma" name="Retrievable" type="boolean"><Value>true</Value></Property>
         <Property qualifier="opendma" name="Searchable" type="boolean"><Value>true</Value></Property>
+        <Property qualifier="opendma" name="FullTextSearchable" type="boolean"><Value>true</Value></Property>
         <Property qualifier="opendma" name="Hidden" type="boolean"><Value>false</Value></Property>
         <Property qualifier="opendma" name="System" type="boolean"><Value>false</Value></Property>
     </OdmaObject>
@@ -164,6 +174,7 @@
         <Property qualifier="opendma" name="Instantiable" type="boolean"><Value>true</Value></Property>
         <Property qualifier="opendma" name="Retrievable" type="boolean"><Value>true</Value></Property>
         <Property qualifier="opendma" name="Searchable" type="boolean"><Value>true</Value></Property>
+        <Property qualifier="opendma" name="FullTextSearchable" type="boolean"><Value>true</Value></Property>
         <Property qualifier="opendma" name="Hidden" type="boolean"><Value>false</Value></Property>
         <Property qualifier="opendma" name="System" type="boolean"><Value>false</Value></Property>
     </OdmaObject>
@@ -183,6 +194,7 @@
         <Property qualifier="opendma" name="Instantiable" type="boolean"><Value>true</Value></Property>
         <Property qualifier="opendma" name="Retrievable" type="boolean"><Value>true</Value></Property>
         <Property qualifier="opendma" name="Searchable" type="boolean"><Value>true</Value></Property>
+        <Property qualifier="opendma" name="FullTextSearchable" type="boolean"><Value>true</Value></Property>
         <Property qualifier="opendma" name="Hidden" type="boolean"><Value>false</Value></Property>
         <Property qualifier="opendma" name="System" type="boolean"><Value>false</Value></Property>
     </OdmaObject>
@@ -201,6 +213,7 @@
         <Property qualifier="opendma" name="ReadOnly" type="boolean"><Value>false</Value></Property>
         <Property qualifier="opendma" name="Hidden" type="boolean"><Value>false</Value></Property>
         <Property qualifier="opendma" name="System" type="boolean"><Value>false</Value></Property>
+        <Property qualifier="opendma" name="Filterable" type="boolean"><Value>true</Value></Property>
     </OdmaObject>
     
     <OdmaObject classNamespace="opendma" className="PropertyInfo">
@@ -215,6 +228,7 @@
         <Property qualifier="opendma" name="ReadOnly" type="boolean"><Value>false</Value></Property>
         <Property qualifier="opendma" name="Hidden" type="boolean"><Value>false</Value></Property>
         <Property qualifier="opendma" name="System" type="boolean"><Value>false</Value></Property>
+        <Property qualifier="opendma" name="Filterable" type="boolean"><Value>true</Value></Property>
     </OdmaObject>
     
     <OdmaObject classNamespace="opendma" className="PropertyInfo">
@@ -229,6 +243,7 @@
         <Property qualifier="opendma" name="ReadOnly" type="boolean"><Value>false</Value></Property>
         <Property qualifier="opendma" name="Hidden" type="boolean"><Value>false</Value></Property>
         <Property qualifier="opendma" name="System" type="boolean"><Value>false</Value></Property>
+        <Property qualifier="opendma" name="Filterable" type="boolean"><Value>true</Value></Property>
     </OdmaObject>
 
     <OdmaObject classNamespace="opendma" className="Class">
@@ -244,6 +259,7 @@
         <Property qualifier="opendma" name="Instantiable" type="boolean"><Value>true</Value></Property>
         <Property qualifier="opendma" name="Retrievable" type="boolean"><Value>true</Value></Property>
         <Property qualifier="opendma" name="Searchable" type="boolean"><Value>true</Value></Property>
+        <Property qualifier="opendma" name="FullTextSearchable" type="boolean"><Value>true</Value></Property>
         <Property qualifier="opendma" name="Hidden" type="boolean"><Value>false</Value></Property>
         <Property qualifier="opendma" name="System" type="boolean"><Value>false</Value></Property>
     </OdmaObject>
@@ -262,6 +278,7 @@
         <Property qualifier="opendma" name="ReadOnly" type="boolean"><Value>false</Value></Property>
         <Property qualifier="opendma" name="Hidden" type="boolean"><Value>false</Value></Property>
         <Property qualifier="opendma" name="System" type="boolean"><Value>false</Value></Property>
+        <Property qualifier="opendma" name="Filterable" type="boolean"><Value>true</Value></Property>
     </OdmaObject>
     
     <OdmaObject classNamespace="opendma" className="PropertyInfo">
@@ -276,6 +293,7 @@
         <Property qualifier="opendma" name="ReadOnly" type="boolean"><Value>false</Value></Property>
         <Property qualifier="opendma" name="Hidden" type="boolean"><Value>false</Value></Property>
         <Property qualifier="opendma" name="System" type="boolean"><Value>false</Value></Property>
+        <Property qualifier="opendma" name="Filterable" type="boolean"><Value>true</Value></Property>
     </OdmaObject>
 
     <OdmaObject classNamespace="opendma" className="Class">
@@ -291,6 +309,7 @@
         <Property qualifier="opendma" name="Instantiable" type="boolean"><Value>true</Value></Property>
         <Property qualifier="opendma" name="Retrievable" type="boolean"><Value>true</Value></Property>
         <Property qualifier="opendma" name="Searchable" type="boolean"><Value>true</Value></Property>
+        <Property qualifier="opendma" name="FullTextSearchable" type="boolean"><Value>true</Value></Property>
         <Property qualifier="opendma" name="Hidden" type="boolean"><Value>false</Value></Property>
         <Property qualifier="opendma" name="System" type="boolean"><Value>false</Value></Property>
     </OdmaObject>
