@@ -13,7 +13,7 @@ enough basic knowledge so you can continue learning by yourself.
 ## Some fundamentals
 
 OpenDMA organizes all information in so called “objects”. Each object consists of a set
-of “properties” that contain the atomic data. A property is uniquely identify by its
+of “properties” that contain the atomic data. A property is uniquely identified by its
 qualified name and can contain data of one predefined type. The special value “null”
 denotes an empty property. Property values can either be of single valued or
 multi valued cardinality. A single valued property can contain exactly one value (or
@@ -47,7 +47,7 @@ Adaptors available for many popular ECM systems, for example for Alfresco, FileN
 Documentum, Sharepoint, OpenText Content Services, ContentManager OnDemand CMOD, IBM DB2
 ContentManager, FileNet ImageServices, Livelink, and more.
 
-Adaptors are packaged as .jar files that need to be put on your classpath – very similar
+Adaptors are packaged as `.jar` files which need to be on the classpath – very similar
 to JDBC drivers:
 
 The `OdmaAdaptorDiscovery` helper can find adaptors available on the classpath based on
