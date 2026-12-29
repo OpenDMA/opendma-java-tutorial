@@ -18,8 +18,8 @@
     </properties>
 
     <scm>
-        <connection>scm:git:git://github.com/OpenDMA/opendma-java-tutorial.git</connection>
-        <developerConnection>scm:git:ssh://git@github.com/OpenDMA/opendma-java-tutorial.git</developerConnection>
+        <connection>scm:git:https://github.com/OpenDMA/opendma-java-tutorial.git</connection>
+        <developerConnection>scm:git:https://github.com/OpenDMA/opendma-java-tutorial.git</developerConnection>
         <url>https://github.com/OpenDMA/opendma-java-tutorial</url>
         <tag>HEAD</tag>
     </scm>
@@ -88,7 +88,7 @@
                 <artifactId>maven-release-plugin</artifactId>
                 <version>3.1.1</version>
                 <configuration>
-                    <pushChanges>false</pushChanges>
+                    <pushChanges>true</pushChanges>
                     <localCheckout>false</localCheckout>
                     <autoVersionSubmodules>true</autoVersionSubmodules>
                     <tagNameFormat>@{project.version}</tagNameFormat>
