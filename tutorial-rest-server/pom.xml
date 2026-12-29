@@ -24,18 +24,19 @@
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <docker.platforms>linux/amd64,linux/arm64/v8,linux/ppc64le</docker.platforms>
         <maven.build.timestamp.format>yyyy-MM-dd'T'HH:mm:ss'Z'</maven.build.timestamp.format>
+        <opendma.version>0.9-SNAPSHOT</opendma.version>
     </properties>
 
     <dependencies>
         <dependency>
             <groupId>org.opendma</groupId>
             <artifactId>opendma-rest-server</artifactId>
-            <version>0.8.1</version>
+            <version>${opendma.version}</version>
         </dependency>
         <dependency>
             <groupId>org.opendma</groupId>
             <artifactId>opendma-xmlrepo</artifactId>
-            <version>0.8.1</version>
+            <version>${opendma.version}</version>
         </dependency>
     </dependencies>
 
