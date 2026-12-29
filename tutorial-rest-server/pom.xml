@@ -24,7 +24,7 @@
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <docker.platforms>linux/amd64,linux/arm64/v8,linux/ppc64le</docker.platforms>
         <maven.build.timestamp.format>yyyy-MM-dd'T'HH:mm:ss'Z'</maven.build.timestamp.format>
-        <opendma.version>0.9-SNAPSHOT</opendma.version>
+        <opendma.version>0.9</opendma.version>
     </properties>
 
     <dependencies>
